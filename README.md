@@ -1,1 +1,1 @@
-# tiranos
+# tiranos_afro

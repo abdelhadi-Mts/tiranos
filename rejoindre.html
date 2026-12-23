@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Rejoindre - TIRANOS_AFRO</title>
+<style>*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}body{color:white;background:#0a0a0a;padding:20px}h1{color:#ffcc00;text-align:center;font-size:38px;line-height:1}a{color:#ffcc00;text-decoration:none}.card{max-width:520px;margin:18px auto;background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);border-radius:18px;padding:20px}label{font-size:13px;font-weight:bold;display:block;margin-bottom:5px;color:#ffcc00}input,select{width:100%;padding:14px;border-radius:12px;border:none;margin-bottom:12px;font-size:15px}.btn{display:block;background:linear-gradient(45deg,#ffcc00,#ff6a00);color:black;text-align:center;padding:16px;border-radius:14px;font-weight:bold;font-size:17px;border:none;width:100%}.back{display:block;text-align:center;margin:15px}</style></head>
+<body>
+<h1>TIRANOS<br>AFRO</h1><p style="text-align:center;margin-top:8px">✍️ Rejoindre le Groupe</p>
+<div class="card">
+<label>Smiya / Prénom *</label><input id="prenom" placeholder="Ex: Abdelhadi">
+<label>Kniya / Nom *</label><input id="nom" placeholder="Ex: Motassim">
+<label>Numéro WhatsApp *</label><input id="tel" placeholder="Ex: 06 XX XX XX XX">
+<label>Age *</label><input id="age" placeholder="Ex: 19">
+<label>Mdina fin saken *</label><input id="ville" placeholder="Ex: El Jadida">
+<label>Tu as déjà joué ?</label><select id="exp"><option>Non, je débute - apprenez-moi</option><option>Oui, un peu</option><option>Oui, je sais jouer</option></select>
+<button class="btn" onclick="send()">💬 Envoyer sur WhatsApp</button>
+<p style="font-size:12px;text-align:center;margin-top:10px;opacity:0.7">L'info dyalek katmchi ghir l WhatsApp dyal TIRANOS_AFRO</p>
+</div><a class="back" href="index.html">← Retour à l'accueil</a>
+<script>function send(){let p=document.getElementById('prenom').value;let n=document.getElementById('nom').value;let t=document.getElementById('tel').value;let a=document.getElementById('age').value;let v=document.getElementById('ville').value;let e=document.getElementById('exp').value;let msg="Salam TIRANOS_AFRO! Bghit ndkhol l groupe.%0A%0ASmiya: "+p+"%0AKniya: "+n+"%0ANuméro: "+t+"%0AAge: "+a+"%0AMdina: "+v+"%0AExpérience: "+e;window.open("https://wa.me/212605127607?text="+msg,"_blank");}</script>
+</body></html>
